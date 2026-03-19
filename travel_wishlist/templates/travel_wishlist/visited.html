@@ -1,3 +1,6 @@
+{% extends 'travel_wishlist/base.html' %}
+{% block content %}
+
 <h2>Visited Places</h2>
 
 {% if visited %}
@@ -10,8 +13,8 @@
 
 {% else %}
 
-    <p>No places visited yet.</p>
+    <p>You have no places in your visited list.</p>
 
 {% endif %}
 
-<a href="{% url 'place_list' %}">Back to Wishlist</a>
+{% endblock %}
