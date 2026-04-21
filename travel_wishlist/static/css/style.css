@@ -1,8 +1,8 @@
 /* Base styles */
 
 #site-header {
-  background: url('../img/jtree.jpg') 0 0 repeat-x;
-  color: rgb(99, 123, 109);
+  background: 0 0 repeat-x;
+  color: rgb(207, 228, 216);
   padding: 40px 0 40px 0px;
   text-align: center;
 }
