@@ -4,3 +4,6 @@ sqlparse==0.5.5
 tzdata==2025.3
 mysqlclient>=2.2.0
 gunicorn==21.0.1
+django-storages==1.14.6
+google-cloud-storage==3.10.1
+Pillow==11.0.0
